@@ -110,6 +110,21 @@ explains the errors. In short:
 * Method 2's false alarms are unusual messages with no close training neighbour.
 * Both methods miss spam that is spam only because of its sender (subscription content, classified ads).
 
+## Verify the evaluation
+
+After running the notebook, use these files to match the reported scores to the underlying predictions:
+
+| To check | Open |
+| --- | --- |
+| Which split a message belongs to | [`data/splits.csv`](data/splits.csv) |
+| Both models' predictions for each held-out message | [`results/test_predictions.csv`](results/test_predictions.csv) |
+| Overall scores and promotion-word counts | [`results/test_overall.csv`](results/test_overall.csv) and [`results/test_challenge.csv`](results/test_challenge.csv) |
+| The evidence discussed in the notebook's error analysis | [`results/test_errors.csv`](results/test_errors.csv) |
+| The six team-authored examples, evaluated separately | [`results/original_examples.csv`](results/original_examples.csv) |
+
+Join the split and prediction files on `msg_id`. In the prediction file, `1` means Spam,
+`0` means Not spam, and `promo=True` selects the promotion-word challenge subset.
+
 ## Reproducibility
 
 The notebook was run top to bottom from a fresh kernel. A second run reproduced every saved results file
