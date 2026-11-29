@@ -154,3 +154,7 @@ few Method 2 probabilities changed by 0.0001 (floating-point noise), with no pre
 * **Libraries:** pandas, NumPy, scikit-learn, PyTorch, sentence-transformers.
 * **AI assistance:** parts of the data-preparation and model code and the notebook structure were drafted with help from
   Claude (Anthropic). The team reviewed, ran and edited all code and is responsible for it.
+## Setup
+1. Clone the repository
+2. Install the required packages
+3. Run the project
